@@ -32,7 +32,7 @@ class Parent extends Student{
 }
 
 
-class main{
+public class main{
     public static void main(String[] args){
 
        Parent prnt=new Parent("anil", "ajay");

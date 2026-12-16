@@ -16,7 +16,7 @@ interface SunRoof {
     void sunroof();
 }
 
-public class ManualCar implements CarInterface, SunRoof {
+class ManualCar implements CarInterface, SunRoof {
     public void start() {
         System.out.println("Manual car is starting......" + carNumber);
     }
@@ -30,7 +30,7 @@ public class ManualCar implements CarInterface, SunRoof {
     }
 }
 
-class Main {
+public class Main {
     public static void main(String[] args) {
         CarInterface manualCar = new ManualCar();
         manualCar.start();

@@ -26,7 +26,7 @@ class Child extends Parent {
     }
 }
 
-class Main {
+public class Main {
     public static void main(String[] args) {
 
         Calculator calc = new Calculator();

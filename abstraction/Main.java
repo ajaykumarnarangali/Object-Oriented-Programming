@@ -63,7 +63,7 @@ public class Main {
         Car manual = new ManualCar();// this is industrial way . so that can we can hide logic , and provide needed
                                      // part.
 
-                                     Test t=new Test()
+                                     Test t=new Test();
                                      t.test();
 
         manual.start();

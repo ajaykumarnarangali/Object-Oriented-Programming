@@ -13,7 +13,7 @@
 
 // import java.util.Scanner;
 
-class Hello {
+public class Hello {
     public static void main(String[] args) {
         /*
          * String name="Ajay Kumar";

@@ -16,7 +16,7 @@ class School {
     }
 }
 
-class Student extends School { // here we give that this student can take all properties of School
+public class Student extends School { // here we give that this student can take all properties of School
     private String name;
 
     Student(String name) {

@@ -1,5 +1,5 @@
 
-class School{
+public class School{
     private String name;
     School(){
         name="ABC";
